@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "382620823722",
+    "project_id": "delivery-app-8daec",
+    "storage_bucket": "delivery-app-8daec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:382620823722:android:9007e6c781bc12df2420d3",
+        "android_client_info": {
+          "package_name": "com.exemplo.delivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeWar8NRH38tYZxDRFOnZZxPTVrM5gawc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
